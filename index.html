@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      margin: 0; padding: 0;
+      background: #fdfdfd;
+      color: #333;
+    }
+    header {
+      background: hsl(44, 100%, 57%);
+      color: white;
+      padding: 1.2rem;
+      text-align: center;
+    }
+    h1 { margin: 0; }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 1.5rem;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      margin-bottom: 1.5rem;
+      padding: 1rem;
+      transition: transform 0.2s;
+    }
+    .card:hover { transform: scale(1.02); }
+    .card h2 { margin-top: 0; color: #b9f327; }
+    .info { font-size: 0.9rem; color: #666; }
+    button {
+      background: #f2c1e3;
+      color: white;
+      padding: 0.5rem 1rem;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 0.5rem;
+    }
+    button:hover { background: #1b4f72; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>神奈川県図書館5選＆カフェ巡りブログ</h1>
+    <p class="no-bg">休日にぴったり！本とカフェ、ちょっとした観光も楽しめるスポット紹介</p>
+    <nav>
+      <ul>
+        <li><a href="https://asobii.net/141967">横浜市中区</a></li>
+        <li><a href="https://www.library.city.kawasaki.jp/contents?3&pid=1901">川崎市中原区</a></li>
+        <li><a href="https://www.yamato-bunka.jp/library/">大和市</a></li>
+        <li><a href="https://ebina.city-library.jp/">海老名市</a></li>
+        <li><a href="https://lib.city.kamakura.kanagawa.jp/riyo_map01.html">鎌倉市</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ヒーロー -->
+    <section class="hero">
+      <figure>
+        <img src="images/library_yokohama.jpg" alt="横浜市中央図書館近くのカフェ">
+      </figure>
+    </section>
+
+    <!-- 横浜市中央図書館 -->
+    <section class="横浜市中央図書館">
+      <div class="container library-description">
+        <h2>横浜市中央図書館</h2>
+        <p>
+          横浜市中央図書館は2025年5月リニューアルOPENしたばかりの図書館です。<br>
+          約170万冊の豊富な蔵書を誇り、子育て支援、障害者支援、歴史資料の活用など<br>
+          多様なサービスを提供しています。
+        </p>
+        <p>
+          野毛坂の中腹に建つ特徴的な六角形の建物は、地上5階・地下3階建てで、<br>
+          地下3階は広大な書庫となっています。
+        </p>
+      </div>
+    </section>
+
+    <!-- 近くの観光スポット -->
+    <section class="近くの観光スポット">
+      <h2>～近くの観光スポット～</h2>
+
+      <div class="container">
+        <h3>野毛山動物園</h3>
+        <nav>
+          <a href="https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/">公式サイト</a>
+        </nav>
+        <figure class="about">
+          <img src="images/nogeyamapanda.jpg" alt="野毛山動物園のレッサーパンダ" class="fullwidth">
+          <figcaption>レッサーパンダのいるエリア</figcaption>
+        </figure>
+        <figure>
+          <img src="images/kirin.jpg" alt="キリン" class="fullwidth">
+          <figcaption>キリンのいるエリア</figcaption>
+        </figure>
+      </div>
+
+      <div class="container cafe-description">
+        <h3>野毛山動物園内ひだまりカフェ</h3>
+        <figure>
+          <img src="images/musashikosugicafe.jpg" alt="ひだまりカフェ" class="fullwidth">
+          <figcaption>園内カフェの様子</figcaption>
+        </figure>
+        <p>
+          野毛山動物園内のは虫類館の近くに隣接しているカフェです。<br>
+          ランチタイムにはキリンとレッサーパンダをテーマにした<br>
+          お子様ランチ風のランチプレートがあります。<br>
+          園内を散歩中の休憩にいかがでしょうか。
+        </p>
+
+        <h4>ひだまりカフェ ｰ メニュー</h4>
+        <table>
+          <tr><td>コーヒー</td><td>400円</td></tr>
+          <tr><td>フィンガードーナツ</td><td>500円</td></tr>
+          <tr><td>カグージェラート</td><td>500円</td></tr>
+          <tr><td>メロンソーダフロート</td><td>500円</td></tr>
+          <tr><td>キリンランチ</td><td>1,000円</td></tr>
+          <tr><td>レッサーパンダランチ</td><td>1,000円</td></tr>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <aside>
+    <div class="container">
+      <h2>INFORMATION</h2>
+      <p>お問い合わせは「ひだまりカフェ」までどうぞ！</p>
+      <figure>
+        <img src="images/coffee.png" alt="コーヒーのイラスト">
+      </figure>
+      <a href="https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/cafe.php" class="button">こちらをクリック！</a>
+    </div>
+  </aside>
+
+  <footer>
+    <small>&copy; 横浜市中央図書館</small>
+  </footer>
+
+  <script>
+    // ナビゲーション内のすべてのリンクを取得
+    const navLinks = document.querySelectorAll("header nav ul li a");
+
+    navLinks.forEach(link => {
+      // マウスが乗ったとき
+      link.addEventListener("mouseenter", () => {
+        link.style.transition = "transform 0.3s ease, color 0.3s ease"; // スムーズに変化
+        link.style.transform = "scale(1.3)"; // 1.3倍に拡大
+        link.style.color = "#FFD700";        // 色を変更（任意）
+      });
+
+      // マウスが離れたとき
+      link.addEventListener("mouseleave", () => {
+        link.style.transform = "scale(1)";
+        link.style.color = "aliceblue";      // 元の色に戻す
+      });
+    });
+  </script>
+</body>
+</html>
+
